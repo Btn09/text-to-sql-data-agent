@@ -1,0 +1,7 @@
+ayar,cevaplanabilir_dogruluk,birlestirme,gruplama,karmasik,kolay,reddedilmeli,duzeltme_ile_kurtarilan,ortalama_sure_sn
+"qwen3:8b, tek deneme",0.818,0.867,0.933,0.300,1.000,0.400,0,2.645
+"qwen3:8b, kendini düzeltme",0.818,0.867,0.933,0.300,1.000,0.400,0,2.679
+"qwen3:14b, tek deneme",0.891,1.000,1.000,0.400,1.000,1.000,0,2.963
+"qwen3:14b, kendini düzeltme",0.891,1.000,1.000,0.400,1.000,1.000,0,3.073
+"qwen3:14b, kendini düzeltme, şema açıklamasız",0.891,0.933,1.000,0.500,1.000,0.800,0,3.234
+"qwen3:14b, kendini düzeltme, düşünme modu",0.964,1.000,0.867,1.000,1.000,1.000,1,11.339
