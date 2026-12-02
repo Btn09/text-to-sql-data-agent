@@ -149,8 +149,8 @@ Reddedilen bir soru:
 Docker ile (Ollama ana makinede çalışırken):
 
 ```bash
-docker build -t veri-ajani .
-docker run -p 8000:8000 veri-ajani
+docker build -t text-to-sql-data-agent .
+docker run -p 8000:8000 text-to-sql-data-agent
 ```
 
 ## Değerlendirmeyi tekrarlama

@@ -54,7 +54,7 @@ async def lifespan(app):
     durum.clear()
 
 
-app = FastAPI(title="Veri Analizi Ajanı", lifespan=lifespan)
+app = FastAPI(title="Text-to-SQL Data Agent", lifespan=lifespan)
 
 
 @app.post("/soru", response_model=Cevap)

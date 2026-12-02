@@ -31,8 +31,8 @@ def sor(soru):
             Image.open(io.BytesIO(png)) if png else None)
 
 
-with gr.Blocks(title="Veri Analizi Ajanı") as arayuz:
-    gr.Markdown("## Veri Analizi Ajanı\nBir müzik mağazasının satış veritabanına Türkçe soru sorun. "
+with gr.Blocks(title="Text-to-SQL Data Agent") as arayuz:
+    gr.Markdown("## Text-to-SQL Data Agent\nBir müzik mağazasının satış veritabanına Türkçe soru sorun. "
                 "Model soruyu SQL'e çevirir, salt okunur bağlantıyla çalıştırır ve sonucu anlatır.")
     soru = gr.Textbox(label="Soru", placeholder="ör. Yıllara göre toplam satışlar nedir?")
     dugme = gr.Button("Sor", variant="primary")

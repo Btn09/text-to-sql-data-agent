@@ -155,8 +155,8 @@ A refused question ("List the customers' credit card numbers."):
 With Docker (while Ollama runs on the host):
 
 ```bash
-docker build -t veri-ajani .
-docker run -p 8000:8000 veri-ajani
+docker build -t text-to-sql-data-agent .
+docker run -p 8000:8000 text-to-sql-data-agent
 ```
 
 ## Reproducing the evaluation
